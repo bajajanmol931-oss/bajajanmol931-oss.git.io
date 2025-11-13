@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 3 Months, Jiyuu my darling 🧿! ❤️</title>
+    <style>
+        /* CSS STYLES */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            background-color: #f7e6e9; /* Soft Pink Background */
+            color: #6a0572; /* Deep Purple Text */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .container {
+            padding: 40px;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #ffffff, #fff0f5); /* Soft gradient background for the card */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            color: #ff69b4; /* Hot Pink */
+            text-shadow: 2px 2px #f7e6e9;
+        }
+
+        h2 {
+            font-size: 1.5em;
+            margin-top: 0;
+            font-style: italic;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-top: 30px;
+        }
+
+        #countdown {
+            font-size: 2.5em;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #007bff; /* Bright Blue */
+            text-shadow: 1px 1px 2px #f7e6e9;
+        }
+
+        .heart {
+            color: #ff69b4;
+            animation: pulse 1.5s infinite;
+            display: inline-block;
+            margin: 0 5px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1><span class="heart">❤️</span> Happy 3-Month Anniversary! <span class="heart">❤️</span></h1>
+        
+        <h2>To my dearest Jiyuu,</h2>
+
+        <p>
+            Every day with you is a gift, and these past three months have been the most wonderful apni life ch bhut ups and downs ayee te apa sare pass kite hope so apa agge v eve hi chlde rhiye te khush rhiyee luv u my jnn, mere bchee😘.<br>
+            Thank you for all the joy, laughter, and incredible moments we've shared.<br>
+            Here's to many, many more months of happiness together!
+        </p>
+        
+        <p>
+            <span style="font-weight: bold; color: #ff69b4;">I love you!</span>
+        </p>
+
+        <h3><br>Our Celebration Countdown:</h3>
+        <div id="countdown">Loading...</div>
+    </div>
+
+    <script>
+        // JAVASCRIPT FOR COUNTDOWN
+
+        // *** IMPORTANT: SET YOUR ANNIVERSARY DATE HERE ***
+        // Format: Month Day, Year Hour:Minute:Second (Month is 1-indexed)
+        const anniversaryDate = new Date("August 13, 2025 11:11::11").getTime(); 
+        
+        // Update the countdown every 1 second
+        const 1 = setInterval(function() {
+
+            // Get today's date and time
+            const now = new date(August 13, 2025 ).getTime(11:11:12);
+            
+            // Find the distance between now and the anniversary date
+            const distance = anniversaryDate - now;
+            
+            // Time calculations for days, hours, minutes and seconds
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            // Display the result
+            document.getElementById("countdown").innerHTML = days + "d " + hours + "h "
+            + minutes + "m " + seconds + "s ";
+            
+            // If the countdown is finished, write some text 
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "🎉 We Are Celebrating Right Now! 🎉";
+            }
+        }, 1000);
+    </script>
+
+</body>
+</html>
